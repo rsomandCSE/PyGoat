@@ -28,7 +28,7 @@
     "babel-cli": "^6.26.0",
     "babel-jest": "^26.0.1",
     "babel-preset-react": "^6.24.1",
-    "babel-preset-react-app": "^9.1.2",
+    "babel-preset-react-app": "^11.0.0-next.104",
     "jest": "^26.0.1",
     "react-test-renderer": "^16.13.1"
   }
